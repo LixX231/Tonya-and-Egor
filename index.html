@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>История любви — Тоня и Егор</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+
+
+<div class="container">
+<header>
+<div class="logo">❤</div>
+<div>
+<h1 class="history">История любви Тони и Егора</h1>
+<div class="sublead">Версия: бета — скоро апдейт до любви 1.0</div>
+</div>
+<div style="margin-left:auto; text-align:right">
+<div id="smallNote" style="color:var(--muted); font-size:0.85rem">Готовься к премьере!</div>
+</div>
+</header>
+
+
+<main>
+<section class="left">
+<div class="card intro">
+<p id="introText"></p>
+
+
+<div class="loader" aria-hidden="false">
+<div class="progress-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+<div class="progress" id="progressBar"></div>
+</div>
+<div class="progress-text" id="progressText">Загрузка истории: <span id="pct">99%</span></div>
+<div style="margin-top:8px">
+<button id="startBtn" class="btn">Начать загрузку</button>
+<button id="surpriseBtn" class="btn ghost">Сюрприз</button>
+</div>
+</div>
+</div>
+
+
+<div class="card" style="margin-top:12px">
+<h2>О них</h2>
+<p style="color:#d7e6ff; margin-top:8px">
+Тоня и Егор — как Wi-Fi и пароль: вроде пока ещё отдельно, но всё равно созданы быть вместе.
+И хотя они официально не встречаются, у всех очевидно одно: загрузка «Истории любви» уже идёт… осталось подождать 99%.
+</p>
+</div>
+</section>
+
+
+<aside class="right">
+<div class="card">
+<h3>Фотографии</h3>
+<div class="photos" id="photos">
+<img class="tonya" src="img/tonya.jpg" alt="Тоня" id="tonyaImg">
+<img class="egor" src="img/egor.jpg" alt="Егор" id="egorImg">
+</div>
+
+<div class="card lovemeter-wrap" style="margin-top:12px">
+  <h3>Love Meter</h3>
+  <div class="lovemeter">
+    <input type="range" min="0" max="100" value="72" />
+    <div class="meter-bubble">72%</div>
+  </div>
+  <small style="color:var(--muted)">Передвинь ползунок — прогресс-бар обновится.</small>
+</div>
+
+
+<div class="controls">
+<button id="kissBtn" class="btn">Поцелуй! 💋</button>
+<button id="addHeartBtn" class="btn ghost">Добавить сердечко</button>
+<div class="heart-counter" title="Сердечки">
+<span id="heartCount">3</span>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+<path d="M12 21s-7.2-4.6-9.8-8.1C-0.7 7.8 5.6 3.1 8 6.5c0 0 1.6 2.2 4 2.2s4-2.2 4-2.2c2.4-3.4 8.7-.7 5.8 6.4C19.2 16.4 12 21 12 21z" fill="#ff7aa6"></path>
+</svg>
+</div>
+</div>
+</div>
+
+
+<div class="card" style="margin-top:12px">
+<h3>Весёлые заметки</h3>
+<p style="color:var(--muted); font-size:0.95rem">Кликайте по фото — пусть вокруг летят сердечки. Кнопка «Поцелуй» добавит сердечко к счётчику и вызовет небольшой взрыв сердечек.</p>
+</div>
+</aside>
+</main>
+
+
+<footer>
+<div>Сайт создан с любовью (и маленькой долей программирования) 💻❤</div>
+</footer>
+</div>
+
+<audio id="kissSound" src="sounds/kiss.mp3" preload="auto"></audio>
+<script src="js/one.js"></script>
+</body>
+</html>
